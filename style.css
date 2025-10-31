@@ -1,0 +1,27 @@
+:root {
+  --thai-green: #4b8b3b;
+  --thai-gold: #d4a437;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: var(--thai-green) !important;
+}
+
+.hero {
+  background: linear-gradient(to bottom, #fff8e1, #ffffff);
+}
+
+.btn-primary {
+  background-color: var(--thai-green);
+  border-color: var(--thai-green);
+}
+
+h1, h2, h3 {
+  color: var(--thai-green);
+}
+
+footer {
+  background-color: var(--thai-gold);
+  color: #fff;
+}

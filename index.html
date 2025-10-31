@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KanomThai - Landing</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <style>
+    :root {
+      --thai-green: #4b8b3b;
+      --thai-gold: #d4a437;
+    }
+
+    .hero {
+      padding: 4rem 0;
+      background: linear-gradient(to bottom, #fff8e1, #ffffff);
+    }
+    @media(min-width:992px){
+      .hero .row { align-items:center; }
+      .hero .left { order:1; }
+      .hero .right { order:2; }
+    }
+
+    .feature-icon { font-size:2.5rem; }
+    footer { background-color: var(--thai-gold); }
+    footer a { text-decoration: none; }
+    .navbar-brand, h1, h2, h3 { color: var(--thai-green) !important; }
+    .btn-primary {
+      background-color: var(--thai-green);
+      border-color: var(--thai-green);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Kanom Hub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">หน้าแรก</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">จุดเด่น</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">รีวิว</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อ</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">ทีมงาน</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header / Hero -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 left">
+          <h1 class="display-5 fw-bold">ขนมไทย Kanom Hub — หวานละมุน อร่อยแบบไทยแท้</h1>
+          <p class="lead">ผลิตและจำหน่ายขนมไทยร่วมสมัย สดใหม่ ทำใหม่ทุกวัน ส่งตรงถึงบ้าน</p>
+          <p>
+            <a class="btn btn-primary me-2" href="#features">ดูสินค้า</a>
+            <a class="btn btn-outline-secondary" href="https://example.com/order">สั่งซื้อเลย</a>
+          </p>
+          <ul class="small text-muted">
+            <li>ขนมไทยเสิร์ฟทันใจ เดลิเวอรี่ทั่วกรุงเทพฯ</li>
+            <li>ใช้วัตถุดิบคุณภาพสูง</li>
+          </ul>
+        </div>
+        <div class="col-lg-6 right text-center">
+          <img src="https://via.placeholder.com/520x320.png?text=Thai+Desserts" alt="ขนมไทย"
+               class="img-fluid rounded">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features -->
+  <section id="features" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="mb-4">จุดเด่นของเรา</h2>
+      <div class="row g-4">
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 p-3 text-center">
+            <div class="feature-icon mb-2">🍮</div>
+            <h5>โปรโมชั่น</h5>
+            <p class="small">......</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 p-3 text-center">
+            <div class="feature-icon mb-2">🍃</div>
+            <h5>สินค้าแนะนำ</h5>
+            <p class="small">.........</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 p-3 text-center">
+            <div class="feature-icon mb-2">🚚</div>
+            <h5>บริการส่งทั่วกรุงเทพฯ</h5>
+            <p class="small">รวดเร็ว แพ็คดี ถึงมือปลอดภัย</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4">รีวิว</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-3">
+            <p>"ขนมอร่อยมาก แพ็คสวยงามมากค่ะ 🎀"</p>
+            <p class="small text-muted mb-0">— คุณแอน</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3">
+            <p>"ส่งไวทันใจเดลิเวอรี่ จะสั่งอีกแน่นอนครับ!"</p>
+            <p class="small text-muted mb-0">— คุณต้น</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3">
+            <p>"รสชาติไทยแท้ หวานน้อย กำลังดี 🍡"</p>
+            <p class="small text-muted mb-0">— คุณฝ้าย</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-5 text-center">
+    <div class="container">
+      <h3>อยากลองไหม?</h3>
+      <p class="mb-3">สั่งวันนี้ ส่งด่วนฟรี! เมื่อถึงยอดขั้นต่ำ 🌟</p>
+      <a href="#" class="btn btn-lg btn-success">สั่งเลย!</a>
+    </div>
+  </section>
+
+  <!-- Social / Contact Footer -->
+  <footer id="contact" class="py-4 text-light">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div>
+        <strong>Kanom Hub</strong><br>
+        <small>ขนมไทยดั้งเดิมร่วมสมัย</small>
+      </div>
+
+      <div class="social">
+        <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank" class="text-light ms-3">Email</a>
+           <a href="https://www.pim.ac.th/" target="_blank" class="text-light ms-3">PIM</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
